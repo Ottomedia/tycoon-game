@@ -1,0 +1,4 @@
+# Ufficiarredati.it Tycoon 16.0 beta
+Richiede Node.js 18+. Eseguire `npm start` nella cartella estratta. Aprire http://localhost:3000. Per giocare da altri dispositivi sulla stessa rete usare l'indirizzo IP del computer server, porta 3000. Per Internet pubblicare questa cartella su un hosting Node.js con comando `npm start` e HTTPS. Condividere il link con codice stanza mostrato nella lobby.
+
+Il creatore della stanza deve mantenere la scheda aperta: il motore originale gira nel browser del creatore, il server inoltra stato e azioni. Le stanze sono in RAM, non persistono al riavvio del server. Non è previsto il recupero dopo ricarica della scheda; una breve interruzione di rete viene ritentata. Non è un sistema anti-cheat. Non usare per tornei competitivi senza un motore server autorevole. Il salvataggio locale rimane per la modalità offline; in multiplayer è disattivato. La beta non è stata collaudata end-to-end in più browser.
